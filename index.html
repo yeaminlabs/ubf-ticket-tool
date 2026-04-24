@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বৈশাখী বাঙালি মিলন মেলা ২০২৬ — টিকেট</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════════
+   TOKENS — RED & WHITE ONLY
+═══════════════════════════════════════════ */
+:root {
+  --red:        #C41E1E;
+  --red-dark:   #8B0000;
+  --red-deep:   #5A0000;
+  --red-mid:    #E02020;
+  --red-light:  #FF4444;
+  --red-pale:   #FFE8E8;
+  --red-faint:  #FFF5F5;
+  --white:      #FFFFFF;
+  --off-white:  #FDF8F8;
+  --gray-light: #F0E8E8;
+  --text-dark:  #1A0000;
+  --text-mid:   #4A1010;
+  --text-soft:  #7A3333;
+  --border:     rgba(196,30,30,0.20);
+  --border-mid: rgba(196,30,30,0.40);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family:'Signika',sans-serif;
+  background: var(--off-white);
+  color: var(--text-dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Subtle dot texture */
+body::before {
+  content:''; position:fixed; inset:0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='1' fill='%23C41E1E' opacity='0.06'/%3E%3C/svg%3E");
+  pointer-events:none; z-index:0;
+}
+
+/* ── HEADER ── */
+header {
+  background: linear-gradient(160deg, var(--red-dark) 0%, var(--red) 60%, var(--red-mid) 100%);
+  text-align: center;
+  padding: 52px 24px 44px;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+header::before {
+  content:'';
+  position:absolute; inset:0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='50' fill='none' stroke='%23ffffff' stroke-width='0.4' opacity='0.08'/%3E%3Ccircle cx='60' cy='60' r='35' fill='none' stroke='%23ffffff' stroke-width='0.4' opacity='0.06'/%3E%3C/svg%3E") center/200px repeat;
+  pointer-events:none;
+}
+
+.header-bar {
+  width: 100%; max-width: 500px; margin: 0 auto 20px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.5), rgba(255,255,255,.9), rgba(255,255,255,.5), transparent);
+  position: relative;
+}
+.header-bar::before, .header-bar::after {
+  content:'✦'; position:absolute; top:50%; transform:translateY(-50%);
+  color:rgba(255,255,255,.7); font-size:14px;
+}
+.header-bar::before { left:22%; }
+.header-bar::after  { right:22%; }
+
+.flower-row { font-size:26px; letter-spacing:8px; margin-bottom:14px; animation:float 4s ease-in-out infinite; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+
+.event-title-org {
+  font-family:'Signika',sans-serif; font-size:clamp(11px,2vw,15px);
+  color:rgba(255,255,255,.75); letter-spacing:4px; text-transform:uppercase; margin-bottom:10px;
+}
+.event-title-bn {
+  font-family:'Signika',sans-serif; font-size:clamp(26px,5.5vw,50px);
+  font-weight:700; line-height:1.2; color:#FFFFFF;
+  text-shadow: 0 2px 20px rgba(0,0,0,.25);
+  margin-bottom:8px;
+}
+.year-badge {
+  display:inline-block; font-family:'Signika',sans-serif; font-size:15px;
+  color:rgba(255,255,255,.9);
+  border:1px solid rgba(255,255,255,.35);
+  padding:4px 22px; border-radius:30px; margin-bottom:22px;
+  background:rgba(255,255,255,.12); backdrop-filter:blur(4px);
+}
+.event-desc {
+  font-family:'Signika',sans-serif; font-size:clamp(14px,2.2vw,16px);
+  line-height:1.9; color:rgba(255,255,255,.82); max-width:640px; margin:0 auto 24px;
+}
+.event-details { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+.detail-pill {
+  display:flex; align-items:center; gap:7px;
+  background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.25);
+  border-radius:40px; padding:7px 18px; backdrop-filter:blur(4px);
+  font-family:'Signika',sans-serif; font-size:13px; color:#FFFFFF;
+}
+.detail-pill .icon { font-size:16px; }
+
+/* ── MAIN CONTENT ── */
+.container { max-width:860px; margin:0 auto; padding:40px 20px 60px; position:relative; z-index:1; }
+.divider { height:1px; background:linear-gradient(90deg,transparent,var(--border-mid),transparent); margin:32px 0; }
+
+.section-label {
+  font-family:'Signika',sans-serif; font-size:11px; letter-spacing:4px;
+  text-transform:uppercase; color:var(--red); opacity:.7; text-align:center; margin-bottom:6px;
+}
+.section-title {
+  font-family:'Signika',sans-serif; font-size:clamp(20px,3.5vw,28px);
+  font-weight:700; color:var(--red-dark); text-align:center; margin-bottom:24px;
+}
+
+/* ── TICKET CARDS ── */
+.tickets-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(185px,1fr)); gap:14px; margin-bottom:28px; }
+.ticket-card {
+  border-radius:14px; padding:22px 16px; cursor:pointer;
+  border:2px solid var(--border); background:var(--white);
+  transition:all .25s ease; position:relative; overflow:hidden; text-align:center;
+  box-shadow: 0 2px 8px rgba(196,30,30,.06);
+}
+.ticket-card::before {
+  content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%;
+  background:radial-gradient(circle at center,rgba(196,30,30,.06) 0%,transparent 65%);
+  opacity:0; transition:opacity .3s;
+}
+.ticket-card:hover::before, .ticket-card.selected::before { opacity:1; }
+.ticket-card:hover { border-color:var(--red); transform:translateY(-3px); box-shadow:0 10px 32px rgba(196,30,30,.15); }
+.ticket-card.selected {
+  border-color:var(--red); background:var(--red-faint);
+  box-shadow:0 0 0 3px rgba(196,30,30,.18),0 10px 32px rgba(196,30,30,.15);
+}
+.ticket-card.popular { border-color:var(--red-mid); }
+.popular-tag {
+  position:absolute; top:11px; right:-18px;
+  background:var(--red); color:#fff;
+  font-size:9px; font-weight:700; letter-spacing:1px;
+  padding:3px 26px; transform:rotate(35deg);
+  font-family:'Signika',sans-serif;
+}
+.ticket-icon { font-size:26px; margin-bottom:9px; display:block; }
+.ticket-type-en { font-family:'Signika',sans-serif; font-size:10px; letter-spacing:2px; color:var(--red); opacity:.8; margin-bottom:3px; }
+.ticket-type-bn { font-family:'Signika',sans-serif; font-size:15px; font-weight:700; color:var(--text-dark); margin-bottom:10px; }
+.ticket-price { font-family:'Signika',sans-serif; font-size:24px; color:var(--red-dark); margin-bottom:4px; }
+.ticket-price span { font-size:13px; color:var(--text-soft); font-family:'Signika',sans-serif;  }
+.ticket-note { font-size:11px; color:var(--text-soft);  line-height:1.4; }
+
+.group-note {
+  text-align:center; font-family:'Signika',sans-serif; font-size:13px;
+  color:var(--red-dark); background:var(--red-pale); border:1px solid var(--border);
+  border-radius:8px; padding:10px 16px; margin-bottom:28px;
+}
+
+/* ── FORM ── */
+.form-section {
+  background:var(--white); border:1px solid var(--border);
+  border-radius:18px; padding:32px 28px;
+  box-shadow:0 4px 24px rgba(196,30,30,.07);
+}
+@media(max-width:560px){ .form-section{padding:22px 16px} }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+@media(max-width:540px){ .form-row{grid-template-columns:1fr} }
+.form-group { margin-bottom:18px; }
+label {
+  display:block; font-family:'Signika',sans-serif; font-size:12px;
+  color:var(--text-mid); margin-bottom:6px; font-weight:600; letter-spacing:.3px;
+}
+label .en { font-family:'Signika',sans-serif; font-size:11px; color:var(--text-soft); display:block;  font-weight:400; }
+input, select {
+  width:100%; background:var(--off-white); border:1.5px solid var(--border);
+  border-radius:9px; padding:11px 14px; color:var(--text-dark);
+  font-family:'Signika',sans-serif; font-size:14px; outline:none;
+  transition:border-color .2s,box-shadow .2s; -webkit-appearance:none;
+}
+input::placeholder { color:rgba(74,16,16,.35); }
+input:focus, select:focus { border-color:var(--red); box-shadow:0 0 0 3px rgba(196,30,30,.12); background:var(--white); }
+select option { background:#fff; color:var(--text-dark); }
+.qty-note { font-size:11px;  color:var(--text-soft); margin-top:5px; }
+
+/* Family members block */
+.family-block {
+  background:var(--red-faint); border:1.5px solid var(--border-mid);
+  border-radius:12px; padding:20px 20px 4px; margin-bottom:18px;
+}
+.family-block-title {
+  font-family:'Signika',sans-serif; font-size:13px; font-weight:700;
+  color:var(--red-dark); margin-bottom:16px; display:flex; align-items:center; gap:8px;
+}
+.family-block-title::before { content:'👨‍👩‍👧‍👦'; font-size:18px; }
+.member-row { margin-bottom:14px; }
+.member-label {
+  display:block; font-family:'Signika',sans-serif; font-size:11px;
+  color:var(--text-mid); font-weight:600; margin-bottom:5px;
+}
+.member-badge {
+  display:inline-block; background:var(--red); color:#fff;
+  font-size:9px; font-family:'Signika',sans-serif; letter-spacing:1px;
+  padding:2px 8px; border-radius:10px; margin-right:6px; vertical-align:middle;
+}
+
+/* Order Summary */
+.order-summary {
+  background:var(--red-pale); border:1px solid var(--border-mid);
+  border-radius:10px; padding:16px 18px; margin:18px 0;
+}
+.summary-row {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:5px 0; font-size:14px; color:var(--text-mid);
+  font-family:'Signika',sans-serif; border-bottom:1px solid rgba(196,30,30,.08);
+}
+.summary-row:last-child { border-bottom:none; }
+.summary-row.total { border-top:1px solid var(--border); margin-top:8px; padding-top:10px; font-weight:700; color:var(--red-dark); font-size:18px; border-bottom:none; }
+
+/* Verified badge */
+.verified-banner {
+  display:none; text-align:center; margin-bottom:14px;
+}
+.verified-badge {
+  display:inline-flex; align-items:center; gap:6px;
+  background:#f0fdf4; border:1px solid #86efac;
+  color:#166534; border-radius:20px; padding:6px 16px;
+  font-size:13px; font-family:'Signika',sans-serif;
+}
+
+/* Submit button */
+.submit-btn {
+  width:100%; padding:15px;
+  background:linear-gradient(135deg,var(--red-mid),var(--red-dark));
+  border:none; border-radius:11px; color:#fff;
+  font-family:'Signika',sans-serif; font-size:17px; font-weight:700;
+  cursor:pointer; transition:all .3s; position:relative; overflow:hidden; margin-top:6px;
+  box-shadow:0 4px 18px rgba(196,30,30,.3);
+}
+.submit-btn::before {
+  content:''; position:absolute; top:0; left:-100%; width:100%; height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent);
+  transition:left .5s;
+}
+.submit-btn:hover::before { left:100%; }
+.submit-btn:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(196,30,30,.4); }
+.submit-btn:disabled { opacity:.55; cursor:not-allowed; transform:none; box-shadow:none; }
+
+/* Error */
+.error-msg { color:#B91C1C; font-size:11px; margin-top:4px;  display:none; }
+.form-group.has-error input,.form-group.has-error select { border-color:#EF4444; box-shadow:0 0 0 2px rgba(239,68,68,.12); }
+.form-group.has-error .error-msg { display:block; }
+
+/* Footer */
+footer {
+  background:var(--red-dark); text-align:center; padding:28px 20px;
+  font-family:'Signika',sans-serif; font-size:13px; color:rgba(255,255,255,.6);
+  position:relative; z-index:1;
+}
+footer .ubf { font-family:'Signika',sans-serif; color:rgba(255,255,255,.45); font-size:10px; letter-spacing:2px; display:block; margin-top:6px; }
+footer .credit { display:block; margin-top:12px; padding-top:12px; border-top:1px solid rgba(255,255,255,.10); font-size:12px; color:rgba(255,255,255,.38); font-family:'Signika',sans-serif;  letter-spacing:.3px; }
+footer .credit strong { color:rgba(255,255,255,.60); font-style:normal; font-weight:600; }
+
+/* Spinner */
+.spinner { display:inline-block; width:17px; height:17px; border:2px solid rgba(255,255,255,.3); border-top-color:#fff; border-radius:50%; animation:spin .8s linear infinite; vertical-align:middle; margin-right:8px; }
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ══════════════════════════════════════
+   MODAL BASE
+══════════════════════════════════════ */
+.modal-overlay {
+  display:none; position:fixed; inset:0;
+  background:rgba(90,0,0,.75); z-index:1000;
+  align-items:center; justify-content:center; padding:16px;
+  backdrop-filter:blur(6px);
+}
+.modal-overlay.show { display:flex; }
+
+.modal {
+  background:#FFFFFF; border-radius:20px; padding:36px 32px;
+  max-width:560px; width:100%;
+  box-shadow:0 24px 80px rgba(139,0,0,.25);
+  animation:modalIn .35s cubic-bezier(.16,1,.3,1);
+  max-height:92vh; overflow-y:auto; position:relative;
+}
+@media(max-width:520px){ .modal{padding:24px 18px;border-radius:16px} }
+@keyframes modalIn { from{opacity:0;transform:translateY(24px) scale(.97)} to{opacity:1;transform:translateY(0) scale(1)} }
+
+.modal-close-x {
+  position:absolute; top:16px; right:18px;
+  background:var(--red-pale); border:none; border-radius:50%;
+  width:32px; height:32px; font-size:16px; cursor:pointer;
+  color:var(--red); display:flex; align-items:center; justify-content:center;
+  transition:background .2s;
+}
+.modal-close-x:hover { background:var(--red-pale); }
+
+/* Modal header stripe */
+.modal-stripe {
+  background:linear-gradient(135deg,var(--red-dark),var(--red-mid));
+  margin:-36px -32px 24px; border-radius:20px 20px 0 0;
+  padding:28px 28px 24px; text-align:center;
+}
+@media(max-width:520px){ .modal-stripe{margin:-24px -18px 20px; border-radius:16px 16px 0 0; padding:22px 18px 18px} }
+.modal-stripe .ms-icon { font-size:40px; margin-bottom:8px; display:block; }
+.modal-stripe h2 { font-family:'Signika',sans-serif; font-size:20px; color:#fff; margin-bottom:4px; }
+.modal-stripe p  { font-family:'Signika',sans-serif; font-size:12px; color:rgba(255,255,255,.7); }
+
+/* ── STUDENT MODAL ── */
+.student-id-note {
+  background:var(--red-faint); border:1px solid var(--border);
+  border-radius:9px; padding:12px 14px; margin-bottom:18px;
+  font-size:12px; color:var(--text-mid); 
+  font-family:'Signika',sans-serif; line-height:1.7;
+}
+.modal-actions { display:flex; gap:10px; margin-top:20px; }
+.btn-cancel {
+  flex:1; padding:12px; background:transparent;
+  border:1.5px solid var(--border-mid); border-radius:9px;
+  color:var(--text-mid); font-family:'Signika',sans-serif;
+  font-size:14px; cursor:pointer; transition:all .2s;
+}
+.btn-cancel:hover { background:var(--red-pale); border-color:var(--red); }
+.btn-verify {
+  flex:2; padding:12px;
+  background:linear-gradient(135deg,var(--red-mid),var(--red-dark));
+  border:none; border-radius:9px; color:#fff;
+  font-family:'Signika',sans-serif; font-size:14px; font-weight:700;
+  cursor:pointer; transition:all .2s;
+}
+.btn-verify:hover { transform:translateY(-1px); box-shadow:0 5px 18px rgba(196,30,30,.35); }
+
+/* ── PAYMENT MODAL ── */
+.pay-summary-box {
+  background:var(--red-faint); border:1px solid var(--border-mid);
+  border-radius:10px; padding:14px 18px; margin-bottom:18px;
+}
+.pay-row {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:6px 0; font-size:13px; color:var(--text-mid);
+  font-family:'Signika',sans-serif; border-bottom:1px solid rgba(196,30,30,.07);
+}
+.pay-row:last-child { border-bottom:none; }
+.pay-row.total { border-top:1px solid var(--border); margin-top:6px; padding-top:10px; font-weight:700; color:var(--red-dark); font-size:17px; }
+
+.interac-block {
+  background:var(--red-dark); border-radius:12px;
+  padding:20px; text-align:center; margin-bottom:18px;
+}
+.interac-block .ib-label { font-family:'Signika',sans-serif; font-size:9px; letter-spacing:3px; color:rgba(255,255,255,.6); margin-bottom:5px; display:block; text-transform:uppercase; }
+.interac-block .ib-email { font-family:'Signika',sans-serif; font-size:16px; color:#fff; font-weight:700; word-break:break-all; }
+.interac-block .ib-amount { font-family:'Signika',sans-serif; font-size:34px; color:#fff; font-weight:700; margin-top:8px; line-height:1; }
+.interac-block .ib-sub { font-size:11px; color:rgba(255,255,255,.5); margin-top:4px; }
+
+.pay-steps { margin-bottom:16px; }
+.pay-step { display:flex; gap:11px; align-items:flex-start; margin-bottom:12px; }
+.pay-step-num {
+  flex-shrink:0; width:24px; height:24px; border-radius:50%;
+  background:var(--red); color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  font-size:11px; font-weight:700; font-family:'Signika',sans-serif; margin-top:2px;
+}
+.pay-step-text { font-family:'Signika',sans-serif; font-size:12px; color:var(--text-mid); line-height:1.6; }
+.pay-step-text em { color:var(--text-soft); display:block;  font-size:11px; }
+.pay-step-text strong { color:var(--red-dark); }
+
+.done-btn {
+  width:100%; padding:15px;
+  background:linear-gradient(135deg,#16A34A,#166534);
+  border:none; border-radius:11px; color:#fff;
+  font-family:'Signika',sans-serif; font-size:17px; font-weight:700;
+  cursor:pointer; transition:all .3s; box-shadow:0 4px 18px rgba(22,101,52,.25);
+}
+.done-btn:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(22,101,52,.4); }
+
+/* ── THANK YOU MODAL ── */
+#thankYouModal .modal {
+  border-top:5px solid var(--red);
+  text-align:center;
+}
+.ty-check {
+  width:80px; height:80px; border-radius:50%;
+  background:linear-gradient(135deg,var(--red-mid),var(--red-dark));
+  display:flex; align-items:center; justify-content:center;
+  margin:0 auto 18px;
+  box-shadow:0 0 0 10px rgba(196,30,30,.10),0 0 0 20px rgba(196,30,30,.05);
+  animation:popIn .5s cubic-bezier(.175,.885,.32,1.275);
+}
+@keyframes popIn{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.ty-check svg { width:40px; height:40px; }
+
+.ty-title { font-family:'Signika',sans-serif; font-size:clamp(20px,4vw,26px); font-weight:700; color:var(--red-dark); margin-bottom:4px; }
+.ty-sub { font-family:'Signika',sans-serif; font-size:15px; color:var(--text-soft); margin-bottom:22px;  }
+
+.ty-order-card {
+  background:var(--red-faint); border:1px solid var(--border);
+  border-radius:12px; padding:18px; margin-bottom:18px; text-align:left;
+}
+.oc-head { font-family:'Signika',sans-serif; font-size:9px; letter-spacing:3px; color:var(--red); opacity:.7; margin-bottom:12px; display:block; text-transform:uppercase; }
+.oc-row { display:flex; justify-content:space-between; align-items:center; padding:7px 0; font-family:'Signika',sans-serif; font-size:13px; border-bottom:1px solid rgba(196,30,30,.08); }
+.oc-row:last-child { border-bottom:none; }
+.oc-row .lbl { color:var(--text-soft); }
+.oc-row .val { color:var(--text-dark); font-weight:600; text-align:right; max-width:60%; word-break:break-word; }
+
+.status-pill {
+  display:inline-flex; align-items:center; gap:6px;
+  background:rgba(234,179,8,.12); border:1px solid rgba(234,179,8,.4);
+  color:#92400E; border-radius:20px; padding:3px 10px; font-size:12px;
+  font-family:'Signika',sans-serif;
+}
+.status-dot { width:6px; height:6px; border-radius:50%; background:#D97706; animation:blink 2s ease-in-out infinite; }
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+.ty-msg {
+  font-family:'Signika',sans-serif; font-size:14px; color:var(--text-mid);
+  line-height:1.85; margin-bottom:16px; text-align:left;
+}
+.ty-email-hi { display:inline-block; background:var(--red-pale); border:1px solid var(--border); border-radius:6px; padding:1px 8px; color:var(--red-dark); font-weight:700; }
+
+.ty-timeline {
+  background:var(--red-faint); border:1px solid var(--border);
+  border-radius:10px; padding:14px 18px; margin-bottom:20px; text-align:left;
+}
+.ty-timeline-row { display:flex; gap:10px; align-items:flex-start; padding:6px 0; font-family:'Signika',sans-serif; font-size:12px; color:var(--text-mid); line-height:1.5; }
+.ty-timeline-dot { width:8px; height:8px; border-radius:50%; margin-top:5px; flex-shrink:0; }
+.ty-timeline-dot.done { background:var(--red); }
+.ty-timeline-dot.pending { background:#D97706; }
+.ty-timeline-dot.waiting { background:#9CA3AF; }
+
+.ty-close-btn {
+  width:100%; padding:13px;
+  background:var(--red-faint); border:1.5px solid var(--border-mid);
+  border-radius:10px; color:var(--red-dark);
+  font-family:'Signika',sans-serif; font-size:15px; font-weight:600;
+  cursor:pointer; transition:all .2s;
+}
+.ty-close-btn:hover { background:var(--red-pale); }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     MAIN PAGE
+══════════════════════════════════════════ -->
+<header>
+  <div class="header-bar"></div>
+  <div class="flower-row">🌸 🌺 🌸 🌺 🌸</div>
+  <div class="event-title-org">United Bangladesh Forum</div>
+  <div class="event-title-bn">বৈশাখী বাঙালি মিলন মেলা</div>
+  <div class="year-badge">২০২৬ · 1433 বঙ্গাব্দ</div>
+  <p class="event-desc">
+    বাংলা নববর্ষকে বরণ করে নিতে আসুন আনন্দ, ঐতিহ্য ও সংস্কৃতির এক অপূর্ব মিলনমেলায়।
+    পরিবার-পরিজন ও প্রিয়জনদের সঙ্গে কাটান এক আনন্দঘন দিন — বাঙালিয়ানার ছোঁয়া, সাংস্কৃতিক অনুষ্ঠান,
+    সুমধুর সঙ্গীত এবং ঐতিহ্যবাহী খাবারের আয়োজন।
+  </p>
+  <div class="event-details">
+    <div class="detail-pill"><span class="icon">📍</span>Hal Roger's Activity Centre, Kamloops, BC</div>
+    <div class="detail-pill"><span class="icon">📅</span>১০ মে, ২০২৬</div>
+    <div class="detail-pill"><span class="icon">⏰</span>সকাল ১১:০০ – বিকাল ৪:০০</div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Ticket Cards -->
+  <div class="section-label">TICKET TYPES</div>
+  <div class="section-title">আপনার টিকেট বেছে নিন</div>
+
+  <div class="tickets-grid">
+    <div class="ticket-card" data-type="Regular" data-price="24.99" onclick="selectTicket(this)">
+      <span class="ticket-icon">🎟️</span>
+      <div class="ticket-type-en">REGULAR</div>
+      <div class="ticket-type-bn">সাধারণ প্রবেশ</div>
+      <div class="ticket-price">$24.99 <span>/জন</span></div>
+      <div class="ticket-note">Single entry · one person</div>
+    </div>
+    <div class="ticket-card" data-type="Student" data-price="19.99" onclick="selectTicket(this)">
+      <span class="ticket-icon">🎓</span>
+      <div class="ticket-type-en">STUDENT</div>
+      <div class="ticket-type-bn">ছাত্র-ছাত্রী</div>
+      <div class="ticket-price">$19.99 <span>/জন</span></div>
+      <div class="ticket-note">Valid student ID at door</div>
+    </div>
+    <div class="ticket-card popular" data-type="Family3" data-price="64.99" onclick="selectTicket(this)">
+      <div class="popular-tag">BEST VALUE</div>
+      <span class="ticket-icon">👨‍👩‍👦</span>
+      <div class="ticket-type-en">FAMILY OF 3</div>
+      <div class="ticket-type-bn">পরিবার (৩ জন)</div>
+      <div class="ticket-price">$64.99 <span>/পরিবার</span></div>
+      <div class="ticket-note">Save $9.98 vs individual</div>
+    </div>
+    <div class="ticket-card popular" data-type="Family4" data-price="84.99" onclick="selectTicket(this)">
+      <div class="popular-tag">BEST VALUE</div>
+      <span class="ticket-icon">👨‍👩‍👧‍👦</span>
+      <div class="ticket-type-en">FAMILY OF 4</div>
+      <div class="ticket-type-bn">পরিবার (৪ জন)</div>
+      <div class="ticket-price">$84.99 <span>/পরিবার</span></div>
+      <div class="ticket-note">Save $14.97 vs individual</div>
+    </div>
+  </div>
+
+  <div class="group-note">💡 পরিবার হিসেবে টিকেট কিনলে বেশি সাশ্রয় — Group tickets save you more!</div>
+  <div class="divider"></div>
+
+  <!-- Form -->
+  <div class="section-label">REGISTRATION</div>
+  <div class="section-title">তথ্য পূরণ করুন</div>
+
+  <div class="form-section">
+    <form id="ticketForm" novalidate>
+
+      <!-- Student verified indicator -->
+      <div class="verified-banner" id="studentVerifiedBanner">
+        <span class="verified-badge">✅ &nbsp;স্টুডেন্ট আইডি যাচাই সম্পন্ন / Student ID Verified</span>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group" id="grp-fname">
+          <label>প্রথম নাম <span class="en">First Name</span></label>
+          <input type="text" id="fname" placeholder="আপনার প্রথম নাম" autocomplete="given-name">
+          <div class="error-msg">প্রথম নাম আবশ্যক</div>
+        </div>
+        <div class="form-group" id="grp-lname">
+          <label>পারিবারিক নাম <span class="en">Last Name</span></label>
+          <input type="text" id="lname" placeholder="আপনার পারিবারিক নাম" autocomplete="family-name">
+          <div class="error-msg">পারিবারিক নাম আবশ্যক</div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group" id="grp-email">
+          <label>আপনার ইমেইল <span class="en">Your Email Address (ticket sent here)</span></label>
+          <input type="email" id="email" placeholder="yourname@email.com" autocomplete="email">
+          <div class="error-msg">সঠিক ইমেইল প্রয়োজন</div>
+        </div>
+        <div class="form-group" id="grp-phone">
+          <label>ফোন নম্বর <span class="en">Phone Number</span></label>
+          <input type="tel" id="phone" placeholder="e.g. 250-555-0100" autocomplete="tel">
+          <div class="error-msg">ফোন নম্বর আবশ্যক</div>
+        </div>
+      </div>
+
+      <div class="form-group" id="grp-ticket">
+        <label>টিকেট প্রকার <span class="en">Ticket Type</span></label>
+        <select id="ticketSelect" onchange="onSelectChange()">
+          <option value="">— টিকেট বেছে নিন / Select a ticket —</option>
+          <option value="Regular|24.99">সাধারণ — Regular ($24.99 / person)</option>
+          <option value="Student|19.99">ছাত্র-ছাত্রী — Student ($19.99 / person)</option>
+          <option value="Family3|64.99">পরিবার ৩ জন — Family of 3 ($64.99)</option>
+          <option value="Family4|84.99">পরিবার ৪ জন — Family of 4 ($84.99)</option>
+        </select>
+        <div class="error-msg">টিকেট প্রকার বেছে নিন</div>
+      </div>
+
+      <!-- Quantity (Regular/Student only) -->
+      <div class="form-group" id="grp-qty" style="display:none;">
+        <label>সংখ্যা <span class="en">Quantity</span></label>
+        <select id="qty" onchange="updateSummary()">
+          <option value="1">১ টি</option>
+          <option value="2">২ টি</option>
+          <option value="3">৩ টি</option>
+          <option value="4">৪ টি</option>
+          <option value="5">৫ টি</option>
+        </select>
+      </div>
+
+      <!-- ── FAMILY OF 3 MEMBER NAMES ── -->
+      <div class="family-block" id="family3-block" style="display:none;">
+        <div class="family-block-title">পরিবারের সদস্যদের নাম লিখুন / Enter all members' names</div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">1</span>প্রধান ব্যক্তি / Primary Person</span>
+          <input type="text" id="f3m1" placeholder="Full name (e.g. Rahim Ahmed)">
+          <div class="error-msg" id="err-f3m1">নাম প্রয়োজন</div>
+        </div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">2</span>দ্বিতীয় সদস্য / 2nd Member</span>
+          <input type="text" id="f3m2" placeholder="Full name (e.g. Fatima Ahmed)">
+          <div class="error-msg" id="err-f3m2">নাম প্রয়োজন</div>
+        </div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">3</span>তৃতীয় সদস্য / 3rd Member</span>
+          <input type="text" id="f3m3" placeholder="Full name (e.g. Sara Ahmed)">
+          <div class="error-msg" id="err-f3m3">নাম প্রয়োজন</div>
+        </div>
+      </div>
+
+      <!-- ── FAMILY OF 4 MEMBER NAMES ── -->
+      <div class="family-block" id="family4-block" style="display:none;">
+        <div class="family-block-title">পরিবারের সদস্যদের নাম লিখুন / Enter all members' names</div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">1</span>প্রধান ব্যক্তি / Primary Person</span>
+          <input type="text" id="f4m1" placeholder="Full name (e.g. Rahim Ahmed)">
+          <div class="error-msg" id="err-f4m1">নাম প্রয়োজন</div>
+        </div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">2</span>দ্বিতীয় সদস্য / 2nd Member</span>
+          <input type="text" id="f4m2" placeholder="Full name (e.g. Fatima Ahmed)">
+          <div class="error-msg" id="err-f4m2">নাম প্রয়োজন</div>
+        </div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">3</span>তৃতীয় সদস্য / 3rd Member</span>
+          <input type="text" id="f4m3" placeholder="Full name (e.g. Sara Ahmed)">
+          <div class="error-msg" id="err-f4m3">নাম প্রয়োজন</div>
+        </div>
+        <div class="member-row">
+          <span class="member-label"><span class="member-badge">4</span>চতুর্থ সদস্য / 4th Member</span>
+          <input type="text" id="f4m4" placeholder="Full name (e.g. Ali Ahmed)">
+          <div class="error-msg" id="err-f4m4">নাম প্রয়োজন</div>
+        </div>
+      </div>
+
+      <!-- Interac sender email -->
+      <div class="form-group" id="grp-interac">
+        <label>আপনার Interac ইমেইল <span class="en">Your Interac e-Transfer Sender Email (for payment confirmation)</span></label>
+        <input type="email" id="interacEmail" placeholder="The email you'll send Interac from" autocomplete="email">
+        <div class="error-msg">সঠিক Interac ইমেইল প্রয়োজন</div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary" id="orderSummary" style="display:none;">
+        <div class="summary-row"><span>টিকেট প্রকার</span><span id="sumType">—</span></div>
+        <div class="summary-row" id="sumQtyRow" style="display:none;"><span>সংখ্যা</span><span id="sumQty">—</span></div>
+        <div class="summary-row"><span>একক মূল্য</span><span id="sumUnit">—</span></div>
+        <div class="summary-row total"><span>মোট পরিমাণ</span><span id="sumTotal">—</span></div>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn" disabled>
+        🌸 &nbsp;টিকেট বুক করুন &nbsp;/&nbsp; Book Ticket
+      </button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  পেমেন্ট Interac e-Transfer এর মাধ্যমে সম্পন্ন হবে। নিশ্চিতকরণের পর ইমেইলে টিকেট পাঠানো হবে।
+  <br>Payment via Interac e-Transfer. Ticket sent by email after confirmation.
+  <span class="ubf">UNITED BANGLADESH FORUM · UBF · KAMLOOPS, BC</span>
+  <span class="credit">Made by <strong>Yeamin Adib</strong> — TRU Student, Kamloops</span>
+</footer>
+
+
+<!-- ══════════════════════════════════════════
+     LOADING OVERLAY
+══════════════════════════════════════════ -->
+<div id="loadingOverlay" style="
+  display:none; position:fixed; inset:0; z-index:2000;
+  background:rgba(90,0,0,.82); backdrop-filter:blur(6px);
+  align-items:center; justify-content:center; flex-direction:column; gap:20px;
+">
+  <div style="
+    width:56px; height:56px; border-radius:50%;
+    border:5px solid rgba(255,255,255,.2);
+    border-top-color:#fff;
+    animation:spin .8s linear infinite;
+  "></div>
+  <div style="text-align:center;">
+    <div style="font-family:'Signika',sans-serif; font-size:18px; font-weight:700; color:#fff; margin-bottom:6px;">
+      জমা হচ্ছে...
+    </div>
+    <div style="font-family:'Signika',sans-serif; font-size:13px; color:rgba(255,255,255,.65);">
+      Please wait — submitting your booking
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     MODAL 1 · STUDENT ID VERIFICATION
+══════════════════════════════════════════ -->
+<div class="modal-overlay" id="studentModal">
+  <div class="modal">
+    <div class="modal-stripe">
+      <span class="ms-icon">🎓</span>
+      <h2>ছাত্র-ছাত্রী যাচাইকরণ</h2>
+      <p>Student ID Verification Required</p>
+    </div>
+
+    <div class="student-id-note">
+      ছাত্র টিকেটের জন্য আপনার বৈধ স্টুডেন্ট আইডির তথ্য প্রয়োজন। ইভেন্টের দিন মূল আইডি সাথে আনুন — ছাড়া প্রবেশ সম্ভব হবে না।
+      <br><em>A valid student ID is required. Bring the original ID to the event.</em>
+    </div>
+
+    <div class="form-group" id="grp-sid">
+      <label>স্টুডেন্ট আইডি নম্বর <span class="en">Student ID Number</span></label>
+      <input type="text" id="studentId" placeholder="e.g. S1234567" maxlength="20">
+      <div class="error-msg">স্টুডেন্ট আইডি নম্বর প্রয়োজন</div>
+    </div>
+    <div class="form-group" id="grp-sinst">
+      <label>প্রতিষ্ঠানের নাম <span class="en">School / College / University</span></label>
+      <input type="text" id="studentInst" placeholder="e.g. Thompson Rivers University">
+      <div class="error-msg">প্রতিষ্ঠানের নাম প্রয়োজন</div>
+    </div>
+    <div class="form-group" id="grp-sexp">
+      <label>আইডি মেয়াদ শেষের মাস <span class="en">ID Expiry Month / Year</span></label>
+      <input type="month" id="studentExpiry">
+      <div class="error-msg">ভবিষ্যতের মেয়াদ শেষের তারিখ প্রয়োজন / Must be a future date</div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="cancelStudentVerification()">বাতিল / Cancel</button>
+      <button class="btn-verify" onclick="confirmStudentId()">✓ &nbsp;যাচাই করুন / Verify</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     MODAL 2 · PAYMENT INFORMATION
+══════════════════════════════════════════ -->
+<div class="modal-overlay" id="paymentModal">
+  <div class="modal">
+    <div class="modal-stripe">
+      <span class="ms-icon">💳</span>
+      <h2>পেমেন্ট করুন / Send Payment</h2>
+      <p>Interac e-Transfer পাঠিয়ে বুকিং সম্পন্ন করুন</p>
+    </div>
+
+    <div class="pay-summary-box">
+      <div class="pay-row"><span>অর্ডার নম্বর</span><span id="pay-ref" style="font-weight:700;color:var(--red-dark)">—</span></div>
+      <div class="pay-row"><span>নাম</span><span id="pay-name">—</span></div>
+      <div class="pay-row"><span>টিকেট</span><span id="pay-ticket">—</span></div>
+      <div class="pay-row total"><span>পাঠাতে হবে / Send Exactly</span><span id="pay-total">—</span></div>
+    </div>
+
+    <div class="interac-block">
+      <span class="ib-label">Send Interac e-Transfer To</span>
+      <div class="ib-email">hasanmuntakim1@gmail.com</div>
+      <div class="ib-amount" id="pay-amount-big">—</div>
+      <div class="ib-sub">CAD · Canadian Dollars</div>
+    </div>
+
+    <div class="pay-steps">
+      <div class="pay-step">
+        <div class="pay-step-num">1</div>
+        <div class="pay-step-text">আপনার ব্যাংক অ্যাপ খুলুন → Interac e-Transfer। <em>Open your banking app → Interac e-Transfer.</em></div>
+      </div>
+      <div class="pay-step">
+        <div class="pay-step-num">2</div>
+        <div class="pay-step-text"><strong>hasanmuntakim1@gmail.com</strong> এ ঠিক <strong id="pay-step-amt">—</strong> পাঠান। <em>Send the exact amount to this email.</em></div>
+      </div>
+      <div class="pay-step">
+        <div class="pay-step-num">3</div>
+        <div class="pay-step-text">ম্যাসেজ ফিল্ডে লিখুন: আপনার নাম + <strong id="pay-step-ref">—</strong>। <em>In the message, write your full name and order number.</em></div>
+      </div>
+      <div class="pay-step">
+        <div class="pay-step-num">4</div>
+        <div class="pay-step-text">পেমেন্ট পাঠানোর পর নিচের বোতামে ক্লিক করুন। <em>After sending, click the button below.</em></div>
+      </div>
+    </div>
+
+    <button class="done-btn" onclick="paymentDone()">
+      ✅ &nbsp;পেমেন্ট পাঠানো হয়েছে &nbsp;/&nbsp; I've Sent the Payment
+    </button>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     MODAL 3 · THANK YOU (popup after done)
+══════════════════════════════════════════ -->
+<div class="modal-overlay" id="thankYouModal">
+  <div class="modal" id="thankYouModal-inner">
+
+    <div class="ty-check">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"/>
+      </svg>
+    </div>
+
+    <div class="ty-title">ধন্যবাদ! 🌸 Thank You!</div>
+    <div class="ty-sub">Your payment has been submitted successfully.</div>
+
+    <div class="ty-order-card">
+      <span class="oc-head">ORDER CONFIRMATION · অর্ডার নিশ্চিতকরণ</span>
+      <div class="oc-row"><span class="lbl">অর্ডার নম্বর / Order #</span><span class="val" id="ty-ref">—</span></div>
+      <div class="oc-row"><span class="lbl">নাম / Name</span><span class="val" id="ty-name">—</span></div>
+      <div class="oc-row"><span class="lbl">ইমেইল / Email</span><span class="val" id="ty-email">—</span></div>
+      <div class="oc-row"><span class="lbl">টিকেট / Ticket</span><span class="val" id="ty-ticket">—</span></div>
+      <div class="oc-row"><span class="lbl">পরিশোধ / Total Paid</span><span class="val" id="ty-total">—</span></div>
+      <div class="oc-row"><span class="lbl">Interac থেকে</span><span class="val" id="ty-interac">—</span></div>
+      <div class="oc-row">
+        <span class="lbl">অবস্থা / Status</span>
+        <span class="val"><span class="status-pill"><span class="status-dot"></span>Pending Confirmation</span></span>
+      </div>
+    </div>
+
+    <p class="ty-msg">
+      আপনার পেমেন্টের তথ্য পাওয়া গেছে। আমরা আপনার Interac ট্রান্সফার নিশ্চিত করার পর
+      <span class="ty-email-hi" id="ty-email-hi">—</span>
+      এই ইমেইলে আপনার অফিশিয়াল টিকেট পাঠানো হবে।
+      <br><br>
+      <em style="color:var(--text-soft);font-size:13px;">
+        We received your payment info. Once your Interac transfer is confirmed, your official ticket will be emailed to the address shown above.
+      </em>
+    </p>
+
+    <div class="ty-timeline">
+      <div class="ty-timeline-row">
+        <div class="ty-timeline-dot done"></div>
+        <div>✅ &nbsp;বুকিং জমা হয়েছে / Booking submitted</div>
+      </div>
+      <div class="ty-timeline-row">
+        <div class="ty-timeline-dot done"></div>
+        <div>✅ &nbsp;পেমেন্ট পাঠানো হয়েছে / Payment sent</div>
+      </div>
+      <div class="ty-timeline-row">
+        <div class="ty-timeline-dot pending"></div>
+        <div>⏳ &nbsp;পেমেন্ট যাচাই চলছে / Payment being confirmed (24–48 hrs)</div>
+      </div>
+      <div class="ty-timeline-row">
+        <div class="ty-timeline-dot waiting"></div>
+        <div>📧 &nbsp;ইমেইলে টিকেট পাঠানো হবে / Ticket will be emailed to you</div>
+      </div>
+    </div>
+
+    <button class="ty-close-btn" onclick="closeThankyou()">বন্ধ করুন / Close &nbsp;✕</button>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════ -->
+<script>
+/* ── CONFIG ─────────────────────────────── */
+const SCRIPT_URL    = 'https://script.google.com/macros/s/AKfycbzuDpDpTNu4hvmh4e7lhAgWVhis0Kk9DHf51qFNhscf48TrUEsZJmnUIKTrfDwyCvtR/exec';
+const INTERAC_EMAIL = 'hasanmuntakim1@gmail.com';
+
+const TICKET_PRICES = {
+  'Regular':  { price:24.99, label:'Regular',     hasQty:true,  members:0 },
+  'Student':  { price:19.99, label:'Student',     hasQty:true,  members:0 },
+  'Family3':  { price:64.99, label:'Family of 3', hasQty:false, members:3 },
+  'Family4':  { price:84.99, label:'Family of 4', hasQty:false, members:4 },
+};
+
+let selectedType    = null;
+let selectedPrice   = 0;
+let studentVerified = false;
+let currentRef      = '';
+let currentPayload  = null;
+
+/* ── REF GENERATOR ──────────────────────── */
+function genRef() {
+  const ch = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  let r = 'UBF-';
+  for (let i=0;i<6;i++) r += ch[Math.floor(Math.random()*ch.length)];
+  return r;
+}
+
+/* ── TICKET CARD CLICK ──────────────────── */
+function selectTicket(card) {
+  document.querySelectorAll('.ticket-card').forEach(c=>c.classList.remove('selected'));
+  card.classList.add('selected');
+  const type  = card.dataset.type;
+  const price = parseFloat(card.dataset.price);
+
+  if (type !== 'Student') {
+    studentVerified = false;
+    document.getElementById('studentVerifiedBanner').style.display='none';
+  }
+  selectedType  = type;
+  selectedPrice = price;
+
+  // Sync dropdown
+  const sel = document.getElementById('ticketSelect');
+  for (let o of sel.options) { if (o.value.startsWith(type+'|')) { sel.value=o.value; break; } }
+
+  if (type==='Student' && !studentVerified) openStudentModal();
+
+  updateQtyAndSummary(type, price);
+  validateForm();
+}
+
+/* ── DROPDOWN CHANGE ────────────────────── */
+function onSelectChange() {
+  const sel = document.getElementById('ticketSelect');
+  const val = sel.value;
+  if (!val) { resetTicket(); return; }
+  const [type, priceStr] = val.split('|');
+
+  if (type !== 'Student') {
+    studentVerified = false;
+    document.getElementById('studentVerifiedBanner').style.display='none';
+  }
+  selectedType  = type;
+  selectedPrice = parseFloat(priceStr);
+
+  document.querySelectorAll('.ticket-card').forEach(c=>{
+    c.classList.toggle('selected', c.dataset.type===type);
+  });
+
+  if (type==='Student' && !studentVerified) openStudentModal();
+  updateQtyAndSummary(type, selectedPrice);
+  validateForm();
+}
+
+function resetTicket() {
+  selectedType=null; selectedPrice=0;
+  document.getElementById('grp-qty').style.display='none';
+  document.getElementById('family3-block').style.display='none';
+  document.getElementById('family4-block').style.display='none';
+  document.getElementById('orderSummary').style.display='none';
+  document.getElementById('submitBtn').disabled=true;
+}
+
+function updateQtyAndSummary(type, price) {
+  const info = TICKET_PRICES[type];
+  // Quantity
+  document.getElementById('grp-qty').style.display = info.hasQty ? 'block' : 'none';
+  if (!info.hasQty) document.getElementById('qty').value=1;
+  // Family member blocks
+  document.getElementById('family3-block').style.display = (type==='Family3') ? 'block' : 'none';
+  document.getElementById('family4-block').style.display = (type==='Family4') ? 'block' : 'none';
+  updateSummary();
+}
+
+function updateSummary() {
+  if (!selectedType) return;
+  const info  = TICKET_PRICES[selectedType];
+  const qty   = info.hasQty ? parseInt(document.getElementById('qty').value) : 1;
+  const total = (selectedPrice * qty).toFixed(2);
+
+  document.getElementById('sumType').textContent  = info.label;
+  document.getElementById('sumUnit').textContent  = '$'+selectedPrice.toFixed(2);
+  document.getElementById('sumTotal').textContent = '$'+total;
+
+  const qr = document.getElementById('sumQtyRow');
+  if (info.hasQty) { qr.style.display='flex'; document.getElementById('sumQty').textContent=qty; }
+  else             { qr.style.display='none'; }
+  document.getElementById('orderSummary').style.display='block';
+  validateForm();
+}
+
+/* ── VALIDATION ─────────────────────────── */
+function validateForm() {
+  const fname       = document.getElementById('fname').value.trim();
+  const lname       = document.getElementById('lname').value.trim();
+  const email       = document.getElementById('email').value.trim();
+  const phone       = document.getElementById('phone').value.trim();
+  const interac     = document.getElementById('interacEmail').value.trim();
+  const studentOk   = selectedType !== 'Student' || studentVerified;
+
+  let membersOk = true;
+  if (selectedType==='Family3') {
+    if (!document.getElementById('f3m1').value.trim()) membersOk=false;
+    if (!document.getElementById('f3m2').value.trim()) membersOk=false;
+    if (!document.getElementById('f3m3').value.trim()) membersOk=false;
+  }
+  if (selectedType==='Family4') {
+    if (!document.getElementById('f4m1').value.trim()) membersOk=false;
+    if (!document.getElementById('f4m2').value.trim()) membersOk=false;
+    if (!document.getElementById('f4m3').value.trim()) membersOk=false;
+    if (!document.getElementById('f4m4').value.trim()) membersOk=false;
+  }
+
+  document.getElementById('submitBtn').disabled =
+    !(fname && lname && isValidEmail(email) && phone && isValidEmail(interac) && selectedType && studentOk && membersOk);
+}
+
+function isValidEmail(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
+document.querySelectorAll('input, select').forEach(el=>el.addEventListener('input', validateForm));
+
+/* ── STUDENT MODAL ──────────────────────── */
+function openStudentModal() {
+  ['grp-sid','grp-sinst','grp-sexp'].forEach(id=>document.getElementById(id).classList.remove('has-error'));
+  document.getElementById('studentId').value='';
+  document.getElementById('studentInst').value='';
+  document.getElementById('studentExpiry').value='';
+  document.getElementById('studentModal').classList.add('show');
+}
+
+function cancelStudentVerification() {
+  document.getElementById('studentModal').classList.remove('show');
+  document.querySelectorAll('.ticket-card').forEach(c=>c.classList.remove('selected'));
+  document.getElementById('ticketSelect').value='';
+  selectedType=null; selectedPrice=0; studentVerified=false;
+  document.getElementById('studentVerifiedBanner').style.display='none';
+  resetTicket();
+}
+
+function confirmStudentId() {
+  const sid   = document.getElementById('studentId').value.trim();
+  const sinst = document.getElementById('studentInst').value.trim();
+  const sexp  = document.getElementById('studentExpiry').value;
+  ['grp-sid','grp-sinst','grp-sexp'].forEach(id=>document.getElementById(id).classList.remove('has-error'));
+  let ok=true;
+  if (!sid)  { document.getElementById('grp-sid').classList.add('has-error');  ok=false; }
+  if (!sinst){ document.getElementById('grp-sinst').classList.add('has-error'); ok=false; }
+  if (!sexp) {
+    document.getElementById('grp-sexp').classList.add('has-error'); ok=false;
+  } else {
+    const now=new Date(); const exp=new Date(sexp+'-01');
+    if (exp.getFullYear()*12+exp.getMonth() < now.getFullYear()*12+now.getMonth()) {
+      document.getElementById('grp-sexp').classList.add('has-error'); ok=false;
+    }
+  }
+  if (!ok) return;
+  studentVerified=true;
+  document.getElementById('studentModal').classList.remove('show');
+  document.getElementById('studentVerifiedBanner').style.display='block';
+  validateForm();
+}
+
+/* ── SUBMISSION LOCK — prevents any double submit ── */
+let isSubmitting = false;
+
+function showLoading() {
+  const el = document.getElementById('loadingOverlay');
+  el.style.display = 'flex';
+}
+function hideLoading() {
+  const el = document.getElementById('loadingOverlay');
+  el.style.display = 'none';
+}
+
+/* ── FORM SUBMIT → Payment Modal ───────── */
+document.getElementById('ticketForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  // ── LOCK: block any duplicate submission ──
+  if (isSubmitting) return;
+
+  const fname   = document.getElementById('fname').value.trim();
+  const lname   = document.getElementById('lname').value.trim();
+  const email   = document.getElementById('email').value.trim();
+  const phone   = document.getElementById('phone').value.trim();
+  const interac = document.getElementById('interacEmail').value.trim();
+
+  // Clear errors
+  ['grp-fname','grp-lname','grp-email','grp-phone','grp-interac','grp-ticket'].forEach(id=>
+    document.getElementById(id).classList.remove('has-error')
+  );
+
+  let hasError=false;
+  if (!fname)               { document.getElementById('grp-fname').classList.add('has-error');   hasError=true; }
+  if (!lname)               { document.getElementById('grp-lname').classList.add('has-error');   hasError=true; }
+  if (!isValidEmail(email)) { document.getElementById('grp-email').classList.add('has-error');   hasError=true; }
+  if (!phone)               { document.getElementById('grp-phone').classList.add('has-error');   hasError=true; }
+  if (!isValidEmail(interac)){ document.getElementById('grp-interac').classList.add('has-error'); hasError=true; }
+  if (!selectedType)        { document.getElementById('grp-ticket').classList.add('has-error');  hasError=true; }
+
+  // Family member validation
+  if (selectedType==='Family3') {
+    ['f3m1','f3m2','f3m3'].forEach(id=>{
+      const el=document.getElementById(id);
+      const errEl=document.getElementById('err-'+id);
+      if (!el.value.trim()) { el.style.borderColor='#EF4444'; errEl.style.display='block'; hasError=true; }
+      else { el.style.borderColor=''; errEl.style.display='none'; }
+    });
+  }
+  if (selectedType==='Family4') {
+    ['f4m1','f4m2','f4m3','f4m4'].forEach(id=>{
+      const el=document.getElementById(id);
+      const errEl=document.getElementById('err-'+id);
+      if (!el.value.trim()) { el.style.borderColor='#EF4444'; errEl.style.display='block'; hasError=true; }
+      else { el.style.borderColor=''; errEl.style.display='none'; }
+    });
+  }
+
+  if (hasError) return;
+
+  // ── LOCK submission & show loading ──
+  isSubmitting = true;
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Submitting...';
+  showLoading();
+
+  const info  = TICKET_PRICES[selectedType];
+  const qty   = info.hasQty ? parseInt(document.getElementById('qty').value) : 1;
+  const total = (selectedPrice * qty).toFixed(2);
+
+  // Collect member names
+  let members = [];
+  if (selectedType==='Family3') {
+    members = [
+      document.getElementById('f3m1').value.trim(),
+      document.getElementById('f3m2').value.trim(),
+      document.getElementById('f3m3').value.trim(),
+    ];
+  } else if (selectedType==='Family4') {
+    members = [
+      document.getElementById('f4m1').value.trim(),
+      document.getElementById('f4m2').value.trim(),
+      document.getElementById('f4m3').value.trim(),
+      document.getElementById('f4m4').value.trim(),
+    ];
+  }
+
+  currentRef = genRef();
+
+  currentPayload = {
+    firstName:     fname,
+    lastName:      lname,
+    fullName:      fname+' '+lname,
+    email:         email,
+    phone:         phone,
+    interacEmail:  interac,
+    ticketType:    info.label,
+    ticketKey:     selectedType,
+    quantity:      qty,
+    unitPrice:     selectedPrice,
+    totalAmount:   parseFloat(total),
+    orderRef:      currentRef,
+    members:       members.join(' | '),
+    studentId:     selectedType==='Student' ? document.getElementById('studentId').value.trim()   : '',
+    studentInst:   selectedType==='Student' ? document.getElementById('studentInst').value.trim() : '',
+    studentExpiry: selectedType==='Student' ? document.getElementById('studentExpiry').value       : '',
+    timestamp:     new Date().toISOString(),
+    status:        'Pending Payment'
+  };
+
+  // ── SINGLE fetch with timeout to avoid hanging ──
+  try {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000); // 12 second max
+    await fetch(SCRIPT_URL, {
+      method:  'POST',
+      mode:    'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify(currentPayload),
+      signal:  controller.signal
+    });
+    clearTimeout(timeout);
+  } catch(err) {
+    // no-cors means we always get an opaque response — network errors are caught here
+    // Either way we proceed to show payment info; Sheet may or may not have received it
+    console.log('Fetch note:', err.name === 'AbortError' ? 'Timed out' : err.message);
+  }
+
+  // ── Hide loading, populate & open payment modal ──
+  hideLoading();
+
+  const ticketLabel = info.label + (info.hasQty && qty>1 ? ' × '+qty : '');
+  document.getElementById('pay-ref').textContent        = currentRef;
+  document.getElementById('pay-name').textContent       = fname+' '+lname;
+  document.getElementById('pay-ticket').textContent     = ticketLabel;
+  document.getElementById('pay-total').textContent      = '$'+total+' CAD';
+  document.getElementById('pay-amount-big').textContent = '$'+total;
+  document.getElementById('pay-step-amt').textContent   = '$'+total+' CAD';
+  document.getElementById('pay-step-ref').textContent   = currentRef;
+
+  document.getElementById('paymentModal').classList.add('show');
+
+  // ── Reset button (but keep isSubmitting=true so form can't resubmit) ──
+  btn.textContent = '🌸  টিকেট বুক করুন  /  Book Ticket';
+});
+
+/* ── PAYMENT DONE → Thank You modal ─────── */
+function paymentDone() {
+  document.getElementById('paymentModal').classList.remove('show');
+
+  const p = currentPayload;
+  const ticketLabel = p.ticketType + (TICKET_PRICES[p.ticketKey].hasQty && p.quantity>1 ? ' × '+p.quantity : '');
+
+  document.getElementById('ty-ref').textContent       = currentRef;
+  document.getElementById('ty-name').textContent      = p.fullName;
+  document.getElementById('ty-email').textContent     = p.email;
+  document.getElementById('ty-ticket').textContent    = ticketLabel;
+  document.getElementById('ty-total').textContent     = '$'+p.totalAmount.toFixed(2)+' CAD';
+  document.getElementById('ty-interac').textContent   = p.interacEmail;
+  document.getElementById('ty-email-hi').textContent  = p.email;
+
+  document.getElementById('thankYouModal').classList.add('show');
+
+  // Reset form for fresh start
+  document.getElementById('ticketForm').reset();
+  document.querySelectorAll('.ticket-card').forEach(c=>c.classList.remove('selected'));
+  selectedType=null; selectedPrice=0; studentVerified=false; isSubmitting=false;
+  document.getElementById('studentVerifiedBanner').style.display='none';
+  document.getElementById('grp-qty').style.display='none';
+  document.getElementById('family3-block').style.display='none';
+  document.getElementById('family4-block').style.display='none';
+  document.getElementById('orderSummary').style.display='none';
+  document.getElementById('submitBtn').disabled=true;
+}
+
+function closeThankyou() {
+  document.getElementById('thankYouModal').classList.remove('show');
+}
+
+/* Close thank you on overlay click */
+document.getElementById('thankYouModal').addEventListener('click', function(e) {
+  if (e.target===this) closeThankyou();
+});
+</script>
+
+</body>
+</html>
